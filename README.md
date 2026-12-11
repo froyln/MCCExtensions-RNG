@@ -18,11 +18,7 @@ features:
     rng: "delegated"
 ```
 
-Then install this extension:
-
-```bash
-java -jar mccextensions.jar install rng
-```
+Then download `rng-<version>.jar` from [Releases](https://github.com/froyln/MCCExtensions-RNG/releases), copy it into `mccextensions/extensions/`, and restart the server.
 
 ## License
 
